@@ -8,4 +8,4 @@ cargo build --release
 
 Now you can run server using command `./target/release/homedisk`.
 
-Next [go to configuration](/Configuration)
+Next [go to configuration](Configuration)
