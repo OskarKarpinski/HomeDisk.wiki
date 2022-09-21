@@ -1,6 +1,6 @@
 # Server Building Documentation
 
-## 👨‍💻 Compile server
+## Compile server
 
 ```bash
 cargo build --release

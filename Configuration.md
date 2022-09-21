@@ -1,6 +1,6 @@
 # Configure server
 
-## 🔒 Generate development TLS certificate
+## Generate development TLS certificate
 
 ```bash
 # Generate private key
@@ -9,7 +9,7 @@ openssl genrsa -out cert.key 204
 openssl req -new -x509 -key cert.key -out cert.pem -days 365
 ```
 
-## 🔧 Configuration file
+## Configuration file
 
 The configuration file must be in the working directory and must be named `config.toml`.
 
